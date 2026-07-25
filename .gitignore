@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+*.pyc
+*.pyo
+
+# Environments & secrets
+.env
+.env.local
+*.env.*
+!.env.example
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker
+.dockerignore
+
+# Frontend build output
+frontend/dist/
+frontend/node_modules/
+frontend/.vite/
+
+# ChromaDB / RAG vector store
+backend/chroma_db/
+
+# Generated PDF documents
+backend/app/ai/rag/documents/*.pdf
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+*.tmp
